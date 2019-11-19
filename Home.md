@@ -1,1 +1,1 @@
-Welcome to the docker-compose-test wiki!
+詳しくは→
