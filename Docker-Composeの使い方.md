@@ -58,4 +58,6 @@ services:
       - 8081:8080
     volumes:
       - ./tomcat/share/logs:/share/logs
+　　environment:
+      DB_PASSWORD: my-secret-pw
 ```
